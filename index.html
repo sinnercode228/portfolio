@@ -424,8 +424,8 @@ footer { padding: 30px 0 40px; font: 13px/1.6 var(--mono); color: var(--muted); 
         </a>
         <a class="lnk" href="#work"><span data-l="ru">Смотреть проекты ↓</span><span data-l="en">See the projects ↓</span></a>
       </div>
-      <p class="proof" data-l="ru"><span>в коммерческой разработке <b>с&nbsp;2019</b></span><span><b>6</b> PR приняты в&nbsp;aiogram и&nbsp;unstructured</span><span><b>3</b> библиотеки на&nbsp;PyPI</span><span>беру новые проекты</span></p>
-      <p class="proof" data-l="en"><span>commercial work <b>since&nbsp;2019</b></span><span><b>6</b> PRs merged into aiogram and unstructured</span><span><b>3</b> libraries on PyPI</span><span>taking on new projects</span></p>
+      <p class="proof" data-l="ru"><span>в коммерческой разработке <b>с&nbsp;2019</b></span><span><b>9</b> PR принято: aiogram, unstructured&nbsp;+2</span><span><b>3</b> библиотеки на&nbsp;PyPI</span><span>беру новые проекты</span></p>
+      <p class="proof" data-l="en"><span>commercial work <b>since&nbsp;2019</b></span><span><b>9</b> PRs merged: aiogram, unstructured&nbsp;+2</span><span><b>3</b> libraries on PyPI</span><span>taking on new projects</span></p>
     </div>
 
     <figure class="hero-shot">
@@ -446,7 +446,7 @@ footer { padding: 30px 0 40px; font: 13px/1.6 var(--mono); color: var(--muted); 
     </div>
 
     <div class="up">
-      <h3><span data-l="ru">PR в&nbsp;aiogram и&nbsp;unstructured</span><span data-l="en">Pull requests to aiogram and unstructured</span></h3>
+      <h3><span data-l="ru">PR в&nbsp;aiogram, unstructured, trafilatura и&nbsp;cashews</span><span data-l="en">Pull requests to aiogram, unstructured, trafilatura and cashews</span></h3>
       <ul class="more-list up-list">
         <li>
           <a class="t" href="https://github.com/aiogram/aiogram/pull/1954" target="_blank" rel="noopener">aiogram&nbsp;#1954</a>
@@ -469,6 +469,11 @@ footer { padding: 30px 0 40px; font: 13px/1.6 var(--mono); color: var(--muted); 
           <p data-l="en"><code>partition_email()</code> no longer fails on attached emails (<code>message/rfc822</code>).</p>
         </li>
         <li>
+          <a class="t" href="https://github.com/Unstructured-IO/unstructured/pull/4598" target="_blank" rel="noopener">unstructured&nbsp;#4598</a>
+          <p data-l="ru">Чанкинг с&nbsp;<code>overlap_all=True</code> больше не&nbsp;выдаёт фрагмент, в&nbsp;котором только перекрытие.</p>
+          <p data-l="en">Chunking with <code>overlap_all=True</code> no longer emits a chunk that holds only the overlap.</p>
+        </li>
+        <li>
           <a class="t" href="https://github.com/Unstructured-IO/unstructured/pull/4599" target="_blank" rel="noopener">unstructured&nbsp;#4599</a>
           <p data-l="ru">Файлы <code>.markdown</code> определяются как Markdown. <span class="ref">Продолжение <a href="https://github.com/Unstructured-IO/unstructured/issues/3670" target="_blank" rel="noopener">#3670</a></span></p>
           <p data-l="en"><code>.markdown</code> files are detected as Markdown. <span class="ref">Follow-up to <a href="https://github.com/Unstructured-IO/unstructured/issues/3670" target="_blank" rel="noopener">#3670</a></span></p>
@@ -477,6 +482,16 @@ footer { padding: 30px 0 40px; font: 13px/1.6 var(--mono); color: var(--muted); 
           <a class="t" href="https://github.com/Unstructured-IO/unstructured/pull/4602" target="_blank" rel="noopener">unstructured&nbsp;#4602</a>
           <p data-l="ru">Отладочные слои <code>partition_pdf()</code> берут DPI и&nbsp;пароль PDF, переданные при разборе. <span class="ref">Закрывает <a href="https://github.com/Unstructured-IO/unstructured/issues/3985" target="_blank" rel="noopener">#3985</a></span></p>
           <p data-l="en"><code>partition_pdf()</code> debug overlays now use the DPI and PDF password passed to partitioning. <span class="ref">Fixes <a href="https://github.com/Unstructured-IO/unstructured/issues/3985" target="_blank" rel="noopener">#3985</a></span></p>
+        </li>
+        <li>
+          <a class="t" href="https://github.com/adbar/trafilatura/pull/1027" target="_blank" rel="noopener">trafilatura&nbsp;#1027</a>
+          <p data-l="ru"><code>fetch_url()</code> повторяет запрос после ошибки чтения urllib3 один раз и&nbsp;без паузы, а&nbsp;не&nbsp;ждёт несколько <code>DOWNLOAD_TIMEOUT</code> подряд. <span class="ref">Закрывает <a href="https://github.com/adbar/trafilatura/issues/1016" target="_blank" rel="noopener">#1016</a></span></p>
+          <p data-l="en"><code>fetch_url()</code> retries a urllib3 read error once, without backoff, instead of waiting several times <code>DOWNLOAD_TIMEOUT</code>. <span class="ref">Fixes <a href="https://github.com/adbar/trafilatura/issues/1016" target="_blank" rel="noopener">#1016</a></span></p>
+        </li>
+        <li>
+          <a class="t" href="https://github.com/Krukov/cashews/pull/437" target="_blank" rel="noopener">cashews&nbsp;#437</a>
+          <p data-l="ru"><code>CacheEtagMiddleware</code> больше не&nbsp;падает на&nbsp;закэшированном <code>StreamingResponse</code> и&nbsp;не&nbsp;выдаёт всем потоковым эндпоинтам один ETag. <span class="ref">Закрывает <a href="https://github.com/Krukov/cashews/issues/428" target="_blank" rel="noopener">#428</a></span></p>
+          <p data-l="en"><code>CacheEtagMiddleware</code> no longer fails on a cached <code>StreamingResponse</code> or gives every streaming endpoint the same ETag. <span class="ref">Fixes <a href="https://github.com/Krukov/cashews/issues/428" target="_blank" rel="noopener">#428</a></span></p>
         </li>
       </ul>
     </div>
