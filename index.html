@@ -424,8 +424,8 @@ footer { padding: 30px 0 40px; font: 13px/1.6 var(--mono); color: var(--muted); 
         </a>
         <a class="lnk" href="#work"><span data-l="ru">Смотреть проекты ↓</span><span data-l="en">See the projects ↓</span></a>
       </div>
-      <p class="proof" data-l="ru"><span>в коммерческой разработке <b>с&nbsp;2019</b></span><span><b>9</b> PR принято: aiogram, unstructured&nbsp;+2</span><span><b>3</b> библиотеки на&nbsp;PyPI</span><span>ищу работу: штат или контракт</span></p>
-      <p class="proof" data-l="en"><span>commercial work <b>since&nbsp;2019</b></span><span><b>9</b> PRs merged: aiogram, unstructured&nbsp;+2</span><span><b>3</b> libraries on PyPI</span><span>open to full-time and contract roles</span></p>
+      <p class="proof" data-l="ru"><span>в коммерческой разработке <b>с&nbsp;2019</b></span><span><b>10</b> PR принято: aiogram, unstructured&nbsp;+3</span><span><b>3</b> библиотеки на&nbsp;PyPI</span><span>ищу работу: штат или контракт</span></p>
+      <p class="proof" data-l="en"><span>commercial work <b>since&nbsp;2019</b></span><span><b>10</b> PRs merged: aiogram, unstructured&nbsp;+3</span><span><b>3</b> libraries on PyPI</span><span>open to full-time and contract roles</span></p>
     </div>
 
     <figure class="hero-shot">
@@ -446,7 +446,7 @@ footer { padding: 30px 0 40px; font: 13px/1.6 var(--mono); color: var(--muted); 
     </div>
 
     <div class="up">
-      <h3><span data-l="ru">PR в&nbsp;aiogram, unstructured, trafilatura и&nbsp;cashews</span><span data-l="en">Pull requests to aiogram, unstructured, trafilatura and cashews</span></h3>
+      <h3><span data-l="ru">PR в&nbsp;aiogram, unstructured, pyTelegramBotAPI, trafilatura и&nbsp;cashews</span><span data-l="en">Pull requests to aiogram, unstructured, pyTelegramBotAPI, trafilatura and cashews</span></h3>
       <ul class="more-list up-list">
         <li>
           <a class="t" href="https://github.com/aiogram/aiogram/pull/1954" target="_blank" rel="noopener">aiogram&nbsp;#1954</a>
@@ -457,6 +457,11 @@ footer { padding: 30px 0 40px; font: 13px/1.6 var(--mono); color: var(--muted); 
           <a class="t" href="https://github.com/aiogram/aiogram/pull/1956" target="_blank" rel="noopener">aiogram&nbsp;#1956</a>
           <p data-l="ru">Необязательный <code>tasks_shutdown_timeout</code>: при остановке polling можно дождаться хендлеров, которые ещё работают. <span class="ref">Закрывает <a href="https://github.com/aiogram/aiogram/issues/1955" target="_blank" rel="noopener">#1955</a></span></p>
           <p data-l="en">Opt-in <code>tasks_shutdown_timeout</code>, so polling shutdown can wait for running handlers. <span class="ref">Fixes <a href="https://github.com/aiogram/aiogram/issues/1955" target="_blank" rel="noopener">#1955</a></span></p>
+        </li>
+        <li>
+          <a class="t" href="https://github.com/eternnoir/pyTelegramBotAPI/pull/2657" target="_blank" rel="noopener">pyTelegramBotAPI&nbsp;#2657</a>
+          <p data-l="ru">Синхронный <code>TextFilter</code> с&nbsp;<code>ignore_case=True</code> приводит к&nbsp;нижнему регистру все условия, а&nbsp;не&nbsp;только первое заданное, и&nbsp;<code>starts_with</code> вместе с&nbsp;<code>ends_with</code> срабатывают, как в&nbsp;асинхронном фильтре.</p>
+          <p data-l="en">The sync <code>TextFilter</code> with <code>ignore_case=True</code> lowers every condition, not only the first one set, so <code>starts_with</code> and <code>ends_with</code> together match as in the asyncio filter.</p>
         </li>
         <li>
           <a class="t" href="https://github.com/Unstructured-IO/unstructured/pull/4568" target="_blank" rel="noopener">unstructured&nbsp;#4568</a>
