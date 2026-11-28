@@ -75,4 +75,4 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
 
 ---
 
-Автор — Грешный Котик, беру заказы на похожие задачи: Telegram [@sinnercode](https://t.me/sinnercode).
+Автор — sinnercode. Ищу работу в штате или на контракте: Telegram [@sinnercode](https://t.me/sinnercode).

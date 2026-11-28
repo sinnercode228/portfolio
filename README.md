@@ -60,4 +60,4 @@ cd excel-dashboard-demo && make setup all
 
 ---
 
-Автор — Грешный Котик, беру заказы на похожие задачи: Telegram [@sinnercode](https://t.me/sinnercode).
+Автор — sinnercode. Ищу работу в штате или на контракте: Telegram [@sinnercode](https://t.me/sinnercode).

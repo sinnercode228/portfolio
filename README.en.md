@@ -60,4 +60,4 @@ Styles and scripts live in the file itself, and nothing loads from other domains
 
 ---
 
-Built by Грешный Котик (sinnercode). I take freelance work like this: Telegram [@sinnercode](https://t.me/sinnercode).
+Built by sinnercode. Open to full-time and contract roles: Telegram [@sinnercode](https://t.me/sinnercode).

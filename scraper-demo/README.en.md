@@ -78,4 +78,4 @@ If robots.txt answers with a 5xx or doesn't answer at all, the scraper treats ev
 
 ---
 
-Built by Грешный Котик (sinnercode). I take freelance work like this: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).
+Built by sinnercode. Open to full-time and contract roles: Telegram [@sinnercode](https://t.me/sinnercode). License: [MIT](LICENSE).

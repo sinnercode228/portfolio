@@ -75,4 +75,4 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
 
 ---
 
-Built by Грешный Котик (sinnercode). I take freelance work like this: Telegram [@sinnercode](https://t.me/sinnercode).
+Built by sinnercode. Open to full-time and contract roles: Telegram [@sinnercode](https://t.me/sinnercode).
